@@ -446,10 +446,82 @@
 
         <!-- Projects Section -->
         <section id="projects" class="mb-5">
-            <h2 class="section-title">Featured Deep-Tech Systems</h2>
+            <h2 class="section-title">Featured Projects & Deep-Tech Systems</h2>
             <div class="row g-4">
 
-                <!-- 1. Edge-Optimized Neural Compression Engine -->
+                <!-- 1. PriceScout -->
+                <div class="col-md-6">
+                    <div class="project-card d-flex flex-column">
+                        <h4>PriceScout: Indian Retail Price Tracker</h4>
+                        <p class="text-muted small mb-3 flex-grow-1">A real-time Indian retail price comparison web
+                            application and companion Chrome extension. Features responsive product cards, instant
+                            cross-store lookup, and a high-speed REST API backend.</p>
+                        <div class="mb-4">
+                            <span class="tech-badge">Next.js</span>
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">Chrome Extension</span>
+                        </div>
+                        <div class="d-flex gap-2 mt-auto">
+                            <a href="https://price-scout-sigma-indol.vercel.app/" target="_blank"
+                                class="btn btn-theme btn-sm px-4">Live Demo</a>
+                            <a href="https://github.com/Srivastavasparsh/price-scout" target="_blank"
+                                class="btn btn-outline-secondary btn-sm px-4">Repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Collab-Space -->
+                <div class="col-md-6">
+                    <div class="project-card d-flex flex-column">
+                        <h4>Collab-Space</h4>
+                        <p class="text-muted small mb-3 flex-grow-1">A real-time collaborative workspace featuring a
+                            Tiptap rich-text editor, live presence cursors, inline review cards, a drag-and-drop Kanban
+                            board, and AI content generation with sub-millisecond Yjs/WebSocket sync.</p>
+                        <div class="mb-4">
+                            <span class="tech-badge">Next.js 16</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                            <span class="tech-badge">TipTap / Yjs</span>
+                            <span class="tech-badge">Prisma</span>
+                            <span class="tech-badge">Supabase</span>
+                        </div>
+                        <div class="d-flex gap-2 mt-auto">
+                            <a href="https://collab-space-eight.vercel.app" target="_blank"
+                                class="btn btn-theme btn-sm px-4">Live Demo</a>
+                            <a href="https://github.com/Srivastavasparsh/collab-space" target="_blank"
+                                class="btn btn-outline-secondary btn-sm px-4">Repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Autonomous On-Call DevOps & Log Triage Agent -->
+                <div class="col-md-6">
+                    <div class="project-card d-flex flex-column">
+                        <h4>Autonomous On-Call DevOps & Log Triage Agent</h4>
+                        <p class="text-muted small mb-3 flex-grow-1">An event-driven, self-healing incident remediation
+                            pipeline that tails production logs in real time via Watchdog and triggers a stateful
+                            LangGraph Diagnose &rarr; Patch &rarr; Verify loop. Validates Gemini-generated patches using
+                            AST syntax checks and isolated Docker/pytest sandboxes before automatically opening a GitHub
+                            Draft PR with a root-cause report.</p>
+                        <div class="mb-4">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">LangGraph</span>
+                            <span class="tech-badge">Gemini API</span>
+                            <span class="tech-badge">Docker</span>
+                            <span class="tech-badge">Watchdog</span>
+                            <span class="tech-badge">GitHub REST API</span>
+                        </div>
+                        <div class="d-flex gap-2 mt-auto">
+                            <a href="https://github.com/Srivastavasparsh/log-triage-platform" target="_blank"
+                                class="btn btn-outline-secondary btn-sm w-100">View Source</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Edge-Optimized Neural Compression Engine -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>Edge-Optimized Neural Compressor</h4>
@@ -470,7 +542,7 @@
                     </div>
                 </div>
 
-                <!-- 2. LLM Red-Teaming & Guardrail Evaluation Framework -->
+                <!-- 5. LLM Red-Teaming & Guardrail Evaluation Framework -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>LLM Red-Teaming & Guardrail Evaluator</h4>
@@ -490,7 +562,7 @@
                     </div>
                 </div>
 
-                <!-- 3. Intelligent Document Extraction Pipeline -->
+                <!-- 6. Intelligent Document Extraction Pipeline -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>Intelligent Document Extraction Pipeline</h4>
@@ -511,26 +583,7 @@
                     </div>
                 </div>
 
-                <!-- 4. SRE Log Triage & Observability Platform -->
-                <div class="col-md-6">
-                    <div class="project-card d-flex flex-column">
-                        <h4>SRE Log Triage & Observability Platform</h4>
-                        <p class="text-muted small mb-3 flex-grow-1">An automated system monitoring pipeline that
-                            ingests, parses, and structures high-volume unstructured server logs to identify anomalies
-                            and accelerate incident Mean-Time-To-Resolution (MTTR).</p>
-                        <div class="mb-4">
-                            <span class="tech-badge">Python</span>
-                            <span class="tech-badge">Regex</span>
-                            <span class="tech-badge">DevOps/SRE</span>
-                        </div>
-                        <div class="d-flex gap-2 mt-auto">
-                            <a href="https://github.com/Srivastavasparsh/log-triage-platform" target="_blank"
-                                class="btn btn-outline-secondary btn-sm w-100">View Source</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 5. SQL MCP Database Server -->
+                <!-- 7. SQL MCP Database Server -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>SQL MCP Database Server</h4>
@@ -549,48 +602,26 @@
                     </div>
                 </div>
 
-                <!-- Collab-Space -->
-                <div class="col-md-6">
-                    <div class="project-card d-flex flex-column">
-                        <h4>Collab-Space</h4>
-                        <p class="text-muted small mb-3 flex-grow-1">A high-performance collaborative workspace built
-                            for real-time document editing and AI content generation. Features sub-millisecond sync via
-                            TipTap/Yjs and live database persistence.</p>
-                        <div class="mb-4">
-                            <span class="tech-badge">Next.js 16</span>
-                            <span class="tech-badge">Prisma</span>
-                            <span class="tech-badge">Supabase (PostgreSQL)</span>
-                            <span class="tech-badge">Google AI SDK</span>
-                        </div>
-                        <div class="d-flex gap-2 mt-auto">
-                            <a href="https://collab-space-eight.vercel.app" target="_blank"
-                                class="btn btn-theme btn-sm px-4">Live Demo</a>
-                            <a href="https://github.com/Srivastavasparsh/collab-space" target="_blank"
-                                class="btn btn-outline-secondary btn-sm px-4">Repo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Sparsh Copilot -->
+                <!-- 8. Sparsh Copilot -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>Sparsh Copilot: Context-Aware AI Coding Assistant</h4>
                         <p class="text-muted small mb-3 flex-grow-1">A Chrome Extension (Manifest V3) acting as an
                             in-browser, zero-spoiler programming mentor for LeetCode. Features real-time DOM scraping
-                            and Socratic AI hints (<500ms latency).</p>
-                                <div class="mb-4">
-                                    <span class="tech-badge">JavaScript</span>
-                                    <span class="tech-badge">FastAPI</span>
-                                    <span class="tech-badge">Meta LLaMA 3.3 70B</span>
-                                </div>
-                                <div class="d-flex gap-2 mt-auto">
-                                    <a href="https://github.com/Srivastavasparsh/Sparsh-Copilot" target="_blank"
-                                        class="btn btn-outline-secondary btn-sm w-100">View Source</a>
-                                </div>
+                            and Socratic AI hints (&lt;500ms latency).</p>
+                        <div class="mb-4">
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">FastAPI</span>
+                            <span class="tech-badge">Meta LLaMA 3.3 70B</span>
+                        </div>
+                        <div class="d-flex gap-2 mt-auto">
+                            <a href="https://github.com/Srivastavasparsh/Sparsh-Copilot" target="_blank"
+                                class="btn btn-outline-secondary btn-sm w-100">View Source</a>
+                        </div>
                     </div>
                 </div>
 
-                <!-- Real-Time Fraud Detection Pipeline -->
+                <!-- 9. Real-Time Fraud Detection Pipeline -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>Real-Time Fraud Detection Pipeline</h4>
@@ -609,7 +640,7 @@
                     </div>
                 </div>
 
-                <!-- DocuMind | Agentic Local RAG -->
+                <!-- 10. DocuMind | Agentic Local RAG -->
                 <div class="col-md-6">
                     <div class="project-card d-flex flex-column">
                         <h4>DocuMind | Agentic Local RAG</h4>
@@ -657,6 +688,7 @@
                         <div class="d-flex flex-wrap gap-2">
                             <span class="tech-badge">PyTorch</span>
                             <span class="tech-badge">TensorFlow</span>
+                            <span class="tech-badge">LangGraph</span>
                             <span class="tech-badge">Model Quantization (PTQ)</span>
                             <span class="tech-badge">LLM Orchestration & RAG</span>
                             <span class="tech-badge">Data ETL</span>
